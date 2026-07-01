@@ -20,4 +20,9 @@ function divide(a, b) {
   return a / b;
 }
 
-module.exports = { add, multiply, subtract, divide };
+function power(base, exponent){
+  if(exponent === 0) return 1;
+  if(base == 0) return 0;
+  return base ** exponent;
+}
+module.exports = { add, multiply, subtract, divide, power };
